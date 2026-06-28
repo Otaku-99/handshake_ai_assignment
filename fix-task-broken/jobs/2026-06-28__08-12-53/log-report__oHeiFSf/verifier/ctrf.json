@@ -1,0 +1,59 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 4,
+            "passed": 3,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1782614578.6211195,
+            "stop": 1782614578.642545
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.0005201009998927475,
+                "start": 1782614578.6304424,
+                "stop": 1782614578.6315658,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_is_valid_json",
+                "status": "passed",
+                "duration": 0.00043302500034769764,
+                "start": 1782614578.6318598,
+                "stop": 1782614578.6327813,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_required_keys",
+                "status": "passed",
+                "duration": 0.0003696010003295669,
+                "start": 1782614578.6331313,
+                "stop": 1782614578.633948,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_correct_values",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0004038150000269525,
+                "start": 1782614578.6343386,
+                "stop": 1782614578.6418269,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_correct_values():\n        \"\"\"Success Criterion 4: report.json contains correct values.\"\"\"\n        report = load_report()\n        expected = compute_expected()\n    \n>       assert report == expected\nE       AssertionError: assert {'top_path': ...nique_ips': 3} == {'top_path': ...nique_ips': 3}\nE         \nE         Omitting 2 identical items, use -vv to show\nE         Differing items:\nE         {'total_requests': 1} != {'total_requests': 6}\nE         Use -v to get more diff\n\n/tests/test_outputs.py:66: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}
